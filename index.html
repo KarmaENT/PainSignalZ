@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PainSignalZ - AI Competitive Intelligence Platform</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuration for custom colors and Inter font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#0A081D', // Deep indigo/dark blue
+                        'primary-purple': '#3B0764', // Deep purple accent
+                        'neon-cta': '#06B6D4', // Cyan/Neon Green for CTAs
+                        'neon-hover': '#22D3EE', // Lighter cyan for hover
+                        'dark-card': '#1C1635', // Slightly lighter card background
+                    },
+                },
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                },
+            }
+        }
+    </script>
+    <style>
+        /* Custom styling for the gradient background and text */
+        .hero-bg {
+            background-color: theme('colors.dark-bg');
+            background-image: radial-gradient(at 0% 0%, theme('colors.primary-purple') 0%, transparent 50%),
+                              radial-gradient(at 100% 100%, #1c003d 0%, transparent 50%);
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #ffffff, #a3a3a3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-100 antialiased hero-bg min-h-screen">
+
+    <!-- Header & Nav Bar -->
+    <header class="sticky top-0 z-50 py-4 border-b border-primary-purple bg-dark-bg/90 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="text-2xl font-bold text-white tracking-wider">
+                PainSignal<span class="text-neon-cta">Z</span>
+            </div>
+            <a href="#demo" class="px-4 py-2 bg-neon-cta text-gray-900 font-semibold text-sm rounded-lg shadow-lg hover:bg-neon-hover transition duration-300">
+                Request a Demo
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- 1. The Hero Section -->
+        <section id="hero" class="hero-bg pt-16 pb-24 lg:pt-32 lg:pb-40 text-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- H1 Headline -->
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold max-w-4xl mx-auto leading-tight mb-4">
+                    <span class="text-gradient">Stop Guessing.</span> Build What Your Competitors' Customers Hate That They Don't Have.
+                </h1>
+
+                <!-- Secondary Subhead -->
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10">
+                    **PainSignalZ** is the AI-powered competitive intelligence platform that transforms public customer frustration from Reddit and forums into prioritized, revenue-generating product roadmap items.
+                </p>
+
+                <!-- CTA Block -->
+                <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4 mb-16">
+                    <a id="demo" href="#final-cta" class="px-8 py-3 bg-neon-cta text-gray-900 font-bold text-lg rounded-xl shadow-2xl shadow-neon-cta/50 hover:bg-neon-hover transform hover:scale-[1.02] transition duration-300 w-full sm:w-auto">
+                        Request a Custom Pain Signal Brief &rarr;
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-200 text-sm font-medium">
+                        See Sample Insights Report (5-minute read)
+                    </a>
+                </div>
+
+                <!-- Hero Image/Visual Proof (Mock Dashboard) -->
+                <div class="bg-dark-card border border-primary-purple/50 rounded-2xl p-4 lg:p-8 max-w-6xl mx-auto shadow-2xl shadow-primary-purple/50">
+                    <div class="text-left mb-4 text-sm font-mono text-neon-cta flex justify-between">
+                        <span>// PainSignalZ: Real-Time Opportunity Dashboard</span>
+                        <span class="text-red-500 font-bold animate-pulse">LIVE FEED</span>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <div class="lg:col-span-2 bg-gray-900 rounded-xl p-6 h-64 flex flex-col justify-between">
+                            <h3 class="text-xl font-semibold mb-3">Competitor Vulnerability Trend</h3>
+                            <!-- Mock Graph/Chart -->
+                            <div class="h-full bg-gray-800 rounded-lg flex items-center justify-center text-gray-500">
+                                [Placeholder: Stylized Graph Spiking with Negative Sentiment]
+                            </div>
+                        </div>
+                        <div class="lg:col-span-1 bg-gray-900 rounded-xl p-6">
+                            <h3 class="text-xl font-semibold mb-3 border-b border-primary-purple pb-2">Latest Pain Signal Flagged</h3>
+                            <div class="p-3 bg-red-900/40 border border-red-700 rounded-lg mb-4">
+                                <p class="text-sm italic text-gray-300 mb-2">"Why does CompetitorX's API break every week? This is costing us dev time."</p>
+                                <span class="inline-block text-xs font-bold text-yellow-300 bg-yellow-900/50 px-2 py-0.5 rounded-full mr-2">[SEVERITY: High]</span>
+                                <span class="inline-block text-xs font-bold text-neon-cta bg-neon-cta/20 px-2 py-0.5 rounded-full">[OPPORTUNITY: Product Gap]</span>
+                            </div>
+                            <div class="p-3 bg-dark-card/50 border border-gray-700 rounded-lg">
+                                <p class="text-sm italic text-gray-400">Flagged: 3 hours ago (Reddit r/devops)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Social Proof / Authority (Placed high for immediate trust) -->
+        <section class="py-12 bg-primary-purple/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-center text-lg font-semibold uppercase tracking-wider text-gray-300 mb-8">
+                    Trusted by product, sales, and strategy teams at leading high-growth SaaS companies.
+                </h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 justify-items-center">
+                    <!-- Trust Bar (Placeholder Logos) -->
+                    <div class="h-8 w-32 bg-gray-700/50 flex items-center justify-center rounded-md text-sm text-gray-400 font-medium">InnovateX</div>
+                    <div class="h-8 w-32 bg-gray-700/50 flex items-center justify-center rounded-md text-sm text-gray-400 font-medium">StrategyCorp</div>
+                    <div class="h-8 w-32 bg-gray-700/50 flex items-center justify-center rounded-md text-sm text-gray-400 font-medium hidden sm:flex">Globalytics</div>
+                    <div class="h-8 w-32 bg-gray-700/50 flex items-center justify-center rounded-md text-sm text-gray-400 font-medium hidden lg:flex">FutureFlow</div>
+                    <div class="h-8 w-32 bg-gray-700/50 flex items-center justify-center rounded-md text-sm text-gray-400 font-medium hidden md:flex">Nexus AI</div>
+                    <div class="h-8 w-32 bg-gray-700/50 flex items-center justify-center rounded-md text-sm text-gray-400 font-medium hidden lg:flex">ApexData</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. The Problem / Pain Point Section -->
+        <section class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+                    The Truth Your Sales Team Needs, But Can't Find.
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Icon Block 1: Discovery -->
+                    <div class="bg-dark-card p-8 rounded-xl border border-primary-purple/50 text-center transition duration-300 hover:shadow-neon-cta/20 hover:shadow-xl">
+                        <div class="text-5xl text-red-500 mb-4">!</div> <!-- Mock Icon -->
+                        <h3 class="text-xl font-semibold mb-3">Problem: The Data is Too Noisy.</h3>
+                        <p class="text-gray-400">Searching raw forums and social feeds is a full-time job. Your analysts are drowning in irrelevant chatter, missing the few critical signals that matter.</p>
+                    </div>
+                    <!-- Icon Block 2: Urgency -->
+                    <div class="bg-dark-card p-8 rounded-xl border border-primary-purple/50 text-center transition duration-300 hover:shadow-neon-cta/20 hover:shadow-xl">
+                        <div class="text-5xl text-red-500 mb-4">&#x23F1;</div> <!-- Mock Icon (Clock) -->
+                        <h3 class="text-xl font-semibold mb-3">Problem: The Insights are Always Late.</h3>
+                        <p class="text-gray-400">By the time a competitor's major vulnerability hits a professional CI report, your product team has already missed the window to capitalize on it.</p>
+                    </div>
+                    <!-- Icon Block 3: Action -->
+                    <div class="bg-dark-card p-8 rounded-xl border border-primary-purple/50 text-center transition duration-300 hover:shadow-neon-cta/20 hover:shadow-xl">
+                        <div class="text-5xl text-red-500 mb-4">&#x2717;</div> <!-- Mock Icon (Cross) -->
+                        <h3 class="text-xl font-semibold mb-3">Problem: No Clear Product Action.</h3>
+                        <p class="text-gray-400">Your CI reports tell you *what* happened, not *what to build*. You lack the crucial link between customer pain and a concrete revenue opportunity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. How PainSignalZ Works (The Solution) -->
+        <section class="py-24 bg-primary-purple/40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+                    The 3-Step Engine That Turns Frustration into Foresight.
+                </h2>
+
+                <div class="relative max-w-5xl mx-auto">
+                    <!-- Vertical Line/Connector -->
+                    <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-neon-cta/30"></div>
+
+                    <!-- Step 1 -->
+                    <div class="flex flex-col md:flex-row mb-12 relative">
+                        <div class="md:w-1/2 md:pr-16 text-right order-2 md:order-1">
+                            <div class="bg-dark-card p-6 rounded-xl border border-neon-cta/50 transition duration-300 hover:scale-[1.01] hover:shadow-2xl hover:shadow-neon-cta/20">
+                                <h3 class="text-2xl font-semibold mb-2 text-neon-cta">Step 1: Deep-Source Extraction</h3>
+                                <h4 class="text-xl font-medium mb-3">Go Beyond the Surface.</h4>
+                                <p class="text-gray-400">We bypass surface-level review sites to scrape genuine, unfiltered user pain from thousands of niche communities, including **Reddit, GitHub issues, and specialized forums.**</p>
+                            </div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-16 flex items-center order-1 md:order-2">
+                            <div class="w-10 h-10 bg-neon-cta rounded-full flex items-center justify-center text-gray-900 font-extrabold text-xl ring-4 ring-primary-purple shrink-0 mb-4 md:mb-0">1</div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flex flex-col md:flex-row mb-12 relative">
+                        <div class="md:w-1/2 md:pr-16 flex items-center order-1">
+                            <div class="w-10 h-10 bg-neon-cta rounded-full flex items-center justify-center text-gray-900 font-extrabold text-xl ring-4 ring-primary-purple shrink-0 mb-4 md:mb-0">2</div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-16 text-left order-2">
+                            <div class="bg-dark-card p-6 rounded-xl border border-neon-cta/50 transition duration-300 hover:scale-[1.01] hover:shadow-2xl hover:shadow-neon-cta/20">
+                                <h3 class="text-2xl font-semibold mb-2 text-neon-cta">Step 2: AI-Powered Classification</h3>
+                                <h4 class="text-xl font-medium mb-3">Filter the Noise. Pinpoint the Pain.</h4>
+                                <p class="text-gray-400">Our proprietary NLP model tags every signal by **Severity, Competitor, Feature, and Revenue Opportunity.** Only the critical, high-value insights make it to your dashboard.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col md:flex-row relative">
+                        <div class="md:w-1/2 md:pr-16 text-right order-2 md:order-1">
+                            <div class="bg-dark-card p-6 rounded-xl border border-neon-cta/50 transition duration-300 hover:scale-[1.01] hover:shadow-2xl hover:shadow-neon-cta/20">
+                                <h3 class="text-2xl font-semibold mb-2 text-neon-cta">Step 3: Actionable Briefs</h3>
+                                <h4 class="text-xl font-medium mb-3">Deliver the Battlecard.</h4>
+                                <p class="text-gray-400">Get a personalized weekly brief, instantly formatted for your **Product, Marketing, and Sales teams.** Stop reading; start fixing and selling.</p>
+                            </div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-16 flex items-center order-1 md:order-2">
+                            <div class="w-10 h-10 bg-neon-cta rounded-full flex items-center justify-center text-gray-900 font-extrabold text-xl ring-4 ring-primary-purple shrink-0 mb-4 md:mb-0">3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sticky/Embedded CTA -->
+                <div class="text-center mt-16">
+                    <a href="#final-cta" class="inline-block px-10 py-3 bg-neon-cta text-gray-900 font-bold text-lg rounded-xl shadow-xl shadow-neon-cta/50 hover:bg-neon-hover transform hover:scale-105 transition duration-300">
+                        Stop Waiting, Start Winning. Get Your Demo &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Social Proof / Testimonial & Authority (Second appearance) -->
+        <section class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Testimonial Block -->
+                <div class="bg-dark-card p-8 md:p-12 rounded-2xl max-w-4xl mx-auto shadow-2xl border-l-4 border-neon-cta">
+                    <p class="text-2xl md:text-3xl italic text-gray-200 leading-snug mb-6">
+                        "PainSignalZ gave our Product team the conviction to finally build the one integration our largest competitor has been delaying for a year. It paid for itself in a quarter."
+                    </p>
+                    <p class="text-xl font-semibold text-neon-cta">—VP of Product, [Placeholder Large Tech Company]</p>
+                </div>
+
+                <!-- Featured By Logos -->
+                <div class="mt-16 text-center">
+                    <h3 class="text-lg font-semibold uppercase tracking-wider text-gray-400 mb-6">As Featured In</h3>
+                    <div class="flex justify-center items-center space-x-8 md:space-x-12">
+                        <div class="h-6 w-20 bg-gray-700/50 flex items-center justify-center rounded-sm text-sm text-gray-400 font-medium">Forbes</div>
+                        <div class="h-6 w-28 bg-gray-700/50 flex items-center justify-center rounded-sm text-sm text-gray-400 font-medium">TechCrunch</div>
+                        <div class="h-6 w-24 bg-gray-700/50 flex items-center justify-center rounded-sm text-sm text-gray-400 font-medium">Next Web</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Use Cases (Feature/Benefit Deep Dive) -->
+        <section class="py-24 bg-dark-bg/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+                    Targeted Intelligence. Targeted Results.
+                </h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Use Case 1: VP of Product -->
+                    <div class="bg-dark-card p-6 rounded-xl border border-primary-purple/50">
+                        <h3 class="text-2xl font-extrabold text-neon-cta mb-4">VP of Product</h3>
+                        <p class="text-sm font-semibold uppercase tracking-wider text-red-400 mb-3">Problem We Solve:</p>
+                        <p class="text-gray-300 mb-6">Wasting development cycles on unvalidated assumptions.</p>
+
+                        <p class="text-sm font-semibold uppercase tracking-wider text-neon-cta mb-3">PainSignalZ Result:</p>
+                        <p class="text-gray-100 font-medium">**Prioritized Product Roadmaps.** See the top 3 features your competitor's customers are begging for, quantified by business impact.</p>
+                    </div>
+
+                    <!-- Use Case 2: Director of Marketing -->
+                    <div class="bg-dark-card p-6 rounded-xl border border-primary-purple/50">
+                        <h3 class="text-2xl font-extrabold text-neon-cta mb-4">Director of Marketing</h3>
+                        <p class="text-sm font-semibold uppercase tracking-wider text-red-400 mb-3">Problem We Solve:</p>
+                        <p class="text-gray-300 mb-6">Generic, weak messaging that sounds like every competitor.</p>
+
+                        <p class="text-sm font-semibold uppercase tracking-wider text-neon-cta mb-3">PainSignalZ Result:</p>
+                        <p class="text-gray-100 font-medium">**High-Converting Messaging.** Get the exact voice and language customers use to describe their frustration, creating marketing copy that instantly resonates.</p>
+                    </div>
+
+                    <!-- Use Case 3: Sales Enablement -->
+                    <div class="bg-dark-card p-6 rounded-xl border border-primary-purple/50">
+                        <h3 class="text-2xl font-extrabold text-neon-cta mb-4">Sales Enablement</h3>
+                        <p class="text-sm font-semibold uppercase tracking-wider text-red-400 mb-3">Problem We Solve:</p>
+                        <p class="text-gray-300 mb-6">Sales reps are caught flat-footed by competitor objections.</p>
+
+                        <p class="text-sm font-semibold uppercase tracking-wider text-neon-cta mb-3">PainSignalZ Result:</p>
+                        <p class="text-gray-100 font-medium">**Real-Time Battlecards.** Receive live alerts and pre-written objection-handling scripts based on competitor vulnerabilities that surfaced hours ago.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Final Call-to-Action -->
+        <section id="final-cta" class="py-24 text-center">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+                    Ready to Exploit the Gaps Your Competition Can't Close?
+                </h2>
+                <p class="text-xl text-gray-300 mb-10">
+                    Book a 15-minute discovery call and we'll deliver a complimentary, high-priority **Pain Signal Brief** on your top competitor.
+                </p>
+                <!-- Final CTA Button -->
+                <a href="#demo" class="px-12 py-4 bg-neon-cta text-gray-900 font-extrabold text-xl rounded-2xl shadow-neon-cta/70 shadow-2xl hover:bg-neon-hover transform hover:scale-105 transition duration-300 w-full sm:w-auto inline-block">
+                    Request Your Custom Pain Signal Brief &rarr;
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-primary-purple bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500">
+            <div class="text-center sm:text-left mb-4 sm:mb-0">
+                &copy; 2025 PainSignalZ. All Rights Reserved.
+            </div>
+            <div class="space-x-4">
+                <a href="#" class="hover:text-neon-cta transition duration-200">About Us</a>
+                <a href="#" class="hover:text-neon-cta transition duration-200">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
